@@ -1,0 +1,205 @@
+/* General */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #292929;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+
+/* Navbar */
+
+.navbar {
+    background-color: #222222;
+    padding: 15px 30px;
+}
+
+.navbar-brand {
+    color: #a52a49;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 20px;
+}
+
+.nav-link:hover {
+    color: #c34a68;
+}
+
+
+/* Banner */
+
+#home {
+    padding: 0;
+    background-color: #222222;
+}
+
+.banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* Common Sections */
+
+.section-padding {
+    padding: 70px 0;
+}
+
+.tag {
+    color: #922541;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+
+/* About */
+
+#about {
+    background-color: #eeeeee;
+}
+
+.profile {
+    width: 230px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 4px solid #922541;
+}
+
+#about p {
+    line-height: 1.8;
+    color: #555555;
+}
+
+
+/* Skills */
+
+#skills {
+    background-color: #292929;
+    color: white;
+}
+
+#skills h2 {
+    color: white;
+}
+
+.skill-box {
+    background-color: #383838;
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 3px solid #922541;
+    height: 100%;
+}
+
+.skill-box h5 {
+    color: #c34a68;
+    font-size: 25px;
+}
+
+.skill-box p {
+    margin: 0;
+}
+
+
+/* Projects */
+
+#projects {
+    background-color: #eeeeee;
+}
+
+.project-box {
+    background-color: white;
+    padding: 30px;
+    border-left: 4px solid #922541;
+    border-radius: 5px;
+    height: 100%;
+}
+
+.project-box h4 {
+    color: #922541;
+}
+
+.project-box p {
+    color: #666666;
+    line-height: 1.7;
+}
+
+
+/* Contact */
+
+#contact {
+    background-color: #dedede;
+}
+
+.contact-btn {
+    background-color: #922541;
+    color: white;
+    padding: 12px 30px;
+    margin-top: 15px;
+}
+
+.contact-btn:hover {
+    background-color: #68172e;
+    color: white;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 12px;
+    }
+
+    .nav-link {
+        margin-left: 8px;
+        font-size: 13px;
+    }
+
+    .section-padding {
+        padding: 45px 15px;
+    }
+
+    .profile {
+        margin-bottom: 25px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+}
